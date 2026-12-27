@@ -20,7 +20,7 @@ import platform
 from datetime import date
 
 # À MODIFIER : remplacez "Développeur" par votre prénom
-prenom = "Développeur"
+prenom = "Christella"
 
 print("=" * 40)
 print(f"Bonjour {prenom} !")
